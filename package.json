@@ -1,0 +1,17 @@
+{
+  "name": "@omnicrm/auth-db02",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/db02.test.ts tests/http-and-jwt.test.ts",
+    "test:live": "node --test tests/live-rls.integration.test.ts",
+    "test:all": "node --test tests/*.test.ts"
+  },
+  "dependencies": {
+    "pg": "^8.16.0"
+  },
+  "devDependencies": {
+    "@types/pg": "^8.15.0"
+  }
+}
